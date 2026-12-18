@@ -1,0 +1,20 @@
+# Données du challenge (X_train ~272 Mo, au-dessus de la limite GitHub de 100 Mo)
+*.csv
+data/
+
+# Soumissions générées
+submissions/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Modèles sauvegardés
+*.pkl
+*.joblib
+
+# macOS
+.DS_Store
