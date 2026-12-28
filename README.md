@@ -19,6 +19,7 @@ The signal is very weak: always predicting "positive" scores 50.7% on the traini
 | GRU + embeddings | 8 | **52.74%** | **51.42%** |
 | MLP + GRU average | 8 | not measured | 51.00% |
 | Attention across allocations | 3 | 52.14% | 51.26% |
+| Attention across allocations | 8 | 52.41% | not submitted |
 
 CV scores are slightly optimistic for the neural networks, because early stopping uses the validation fold. The noise on a public score is about ±0.8 point (one standard error over 120 dates), so models are compared fold by fold in CV rather than on the leaderboard.
 
@@ -39,7 +40,7 @@ CV scores are slightly optimistic for the neural networks, because early stoppin
 | **Standardising features within each date** | No gain (-0.1 point) |
 | **Training on full dates only** | No gain |
 | **Giving more weight to large moves in the loss** | No clear gain (+0.05 point, 4 folds out of 8) |
-| **Attention across the allocations of a date** | On par with the MLP on 3 folds, full run in progress |
+| **Attention across the allocations of a date** | On par with the MLP: 52.08% against 52.07% on the test-like measure, better on 5 folds out of 8 |
 
 **Next step**: combine the GRU (history of each allocation) with attention (context of the date).
 
