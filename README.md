@@ -13,12 +13,12 @@ The signal is very weak: always predicting "positive" scores 50.7% on the traini
 | Model | Folds | CV accuracy | Public score |
 |---|---|---|---|
 | LightGBM (official benchmark) | 8 | 52.22% | 50.79% |
-| MLP + embeddings | 3 | 52.16% | **51.39%** |
+| MLP + embeddings | 3 | 52.16% | 51.39% |
 | MLP + embeddings | 8 | 52.42% | 51.01% |
 | GRU + embeddings | 3 | 52.41% | 51.11% |
-| GRU + embeddings | 8 | **52.74%** | not reported |
+| GRU + embeddings | 8 | **52.74%** | **51.42%** |
 | MLP + GRU average | 8 | not measured | 51.00% |
-| Attention across allocations | 3 | 52.14% | not submitted |
+| Attention across allocations | 3 | 52.14% | 51.26% |
 
 CV scores are slightly optimistic for the neural networks, because early stopping uses the validation fold. The noise on a public score is about ±0.8 point (one standard error over 120 dates), so models are compared fold by fold in CV rather than on the leaderboard.
 
