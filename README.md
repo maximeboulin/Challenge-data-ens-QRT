@@ -48,7 +48,7 @@ CV scores are slightly optimistic for the neural networks, because early stoppin
 
 | File | Content |
 |---|---|
-| `MLP.ipynb` | MLP, test-like validation, loss weighting |
+| `MLP.ipynb` | MLP, test-like validation, average over random seeds |
 | `GRU.ipynb` | GRU on the 20-day sequence |
 | `ATTENTION.ipynb` | Attention across the allocations of a date |
 | `BLEND.ipynb` | Average of the MLP and GRU probabilities |
